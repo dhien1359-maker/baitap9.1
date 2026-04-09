@@ -6,6 +6,6 @@
 -*Lớp:* D18CNPM4
 
 ## Kết quả
-<img width="871" height="1884" alt="image" src="https://github.com/user-attachments/assets/04601160-4f88-40c9-afcf-3a875f5fe288" />
-<img width="871" height="1884" alt="image" src="https://github.com/user-attachments/assets/92c5d7c7-c819-4eee-83d0-11d06276dc77" />
-<img width="871" height="1884" alt="image" src="https://github.com/user-attachments/assets/57c8bae5-3349-4eb0-b621-3b69d202a080" />
+<img width="871" height="1884" alt="image" src="https://github.com/user-attachments/assets/8aa89be4-bd3e-483f-9fd3-98b714b84d06" />
+<img width="871" height="1884" alt="image" src="https://github.com/user-attachments/assets/74233039-8199-4c1d-8d24-b7400f9a3a94" />
+<img width="871" height="1884" alt="image" src="https://github.com/user-attachments/assets/46881c29-1d4e-4754-94ff-6e2e2dc724e5" />
